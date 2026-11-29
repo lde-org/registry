@@ -1,6 +1,6 @@
 {
 	"name": "lua-sys",
-	"description": "LuaJIT C api bindings for lde.",
+	"description": "Lua C API bindings and multi-runtime host for lde.",
 	"authors": [
 		"David Cruz <david@bycruz.dev>"
 	],
@@ -38,6 +38,10 @@
 		"0.1.7": {
 			"commit": "4fb0200585ea7d91408a77167924f131353799dd",
 			"sha256": "d1588d3019e328bf6f07cd14fefabda0c04b4d5afd833b5c22ff95284d4f4e7e"
+		},
+		"0.2.1": {
+			"commit": "74532b47fb253be5913666dd4a0a5849b4a34280",
+			"sha256": "69906aec76162dc2dc774fba5d3fc65beb96d6735b6074ddd38333d91e6cd407"
 		}
 	}
 }
