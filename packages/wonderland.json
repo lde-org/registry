@@ -98,6 +98,10 @@
 		"0.1.22": {
 			"commit": "1051a2508f8b57d29cd17af3831a68edc7060a25",
 			"sha256": "f0c674fa3a6535e878231fbc83cb35bf1590384637d808c4450d772604d4e74e"
+		},
+		"0.1.23": {
+			"commit": "3bcacd96f443dfe7a5675978e6e01681db9e6cc7",
+			"sha256": "0883ebc8d67e57929e1aca19a247f19538116260c3dee05b72d878399b46f314"
 		}
 	},
 	"dependencies": {
