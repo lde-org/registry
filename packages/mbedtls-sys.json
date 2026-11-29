@@ -1,0 +1,15 @@
+{
+	"name": "mbedtls-sys",
+	"description": "Static mbedTLS for lde packages.",
+	"authors": [
+		"David Cruz <david@bycruz.dev>"
+	],
+	"git": "https://github.com/lde-org/mbedtls-sys.git",
+	"branch": "master",
+	"versions": {
+		"0.1.0": {
+			"commit": "dcfd948cd67d7ff45a5a65e2df035115d8c17cc8",
+			"sha256": "f23f19d4156ecaca5120293d6267881e1cb0b81d00aeabc0ae632bd35d063510"
+		}
+	}
+}
