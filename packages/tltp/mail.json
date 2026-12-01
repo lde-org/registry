@@ -26,6 +26,14 @@
 		"0.3.4": {
 			"commit": "63b84bb3dafe709fe1a074c5a3084814473110cd",
 			"sha256": "97a33856400d4570e7b846514f0bd407ef2ae82a51b00ed7ea13c5404918efce"
+		},
+		"0.5.0": {
+			"commit": "ae9816ae05c0df90b222ecbe9c1f1bec0705cc76",
+			"sha256": "f3a00baf881141b2455b1b7b4591a3ff5283f5238ea3873be7693dbd55c6ed64"
 		}
+	},
+	"dependencies": {
+		"sstream": "0.1.5",
+		"tltp": "0.5.0"
 	}
 }
