@@ -34,6 +34,15 @@
 		"0.5.0": {
 			"commit": "47bc65aa4dabbcc2c993813a74fcbd9701927881",
 			"sha256": "02cf23d7001cb317559cbe25d21a15195b72834c808f9cf99236898c4b7b0852"
+		},
+		"0.6.0": {
+			"commit": "e7a39cd25c9a1394d53ea941303178db0a6fb362",
+			"sha256": "0507a0667cf52b70392079a02378e5bfea6ca203b2afc7d3e20b8fa6eadccc96"
 		}
+	},
+	"dependencies": {
+		"ansicolor": "0.4.0",
+		"fstrings": "0.2.0",
+		"sstream": "0.1.6"
 	}
 }
