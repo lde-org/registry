@@ -1,0 +1,17 @@
+{
+	"name": "lye",
+	"description": "A language server for LuaJIT",
+	"git": "https://github.com/lde-org/lye.git",
+	"branch": "master",
+	"versions": {
+		"0.2.1": {
+			"commit": "8d7f3c15482608bdf86e21242c4558ae4a0a314c",
+			"sha256": "8b8c1cd8a5cebab0f2f63807382160cfa748c20bdf1dc969a0d5e3d24a79f37c"
+		}
+	},
+	"dependencies": {
+		"env": "^0.1.0",
+		"fs": "^0.3.0",
+		"rapidhash": "^0.1.0"
+	}
+}
