@@ -34,6 +34,14 @@
 		"0.3.3": {
 			"commit": "1eb37f6c375066d84b7a308e288f07ff2cfdd906",
 			"sha256": "9ee4920afc2333b8b58739f37fe691deacdd552fd01cca6aac2ac4d13dce789f"
+		},
+		"0.3.4": {
+			"commit": "591d1e985995b268859c19f8599d64cf232416e1",
+			"sha256": "a63ee943cc56fa896a975fd81ac8bfb6e29b15df031a94eb097be77f29820745"
 		}
+	},
+	"dependencies": {
+		"path": "^0.1.0",
+		"utf8": "^0.1.0"
 	}
 }
