@@ -137,6 +137,11 @@
 			"commit": "592f877ce59df65564bf301591243f25d532c45e",
 			"git": "https://github.com/wfl-org/winit.git",
 			"sha256": "ffebbc4eafcc536d2892d4ebe7ab2ba4585c0e11865b99a16d09bc475331616c"
+		},
+		"0.1.29": {
+			"commit": "3397737322277fcec974dc3723a7360a7a6c31ce",
+			"git": "https://github.com/wfl-org/winit.git",
+			"sha256": "0cd0860bb4b5a3c4bd6d0fb21c3aadeeac4760b9c260e48a7bddbf549e6e375b"
 		}
 	}
 }
