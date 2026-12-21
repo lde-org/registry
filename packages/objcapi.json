@@ -1,0 +1,15 @@
+{
+	"name": "objcapi",
+	"description": "The Objective-C runtime for LuaJIT, on macOS and iOS",
+	"authors": [
+		"David Cruz <david@bycruz.dev>"
+	],
+	"git": "https://github.com/wfl-org/objcapi.git",
+	"branch": "master",
+	"versions": {
+		"0.1.0": {
+			"commit": "7f80b68efb53a50bbce3232d3b702f196d331f6b",
+			"sha256": "656295ce34c77973e0c8b4f72ba839458d5b6d2943abf24454baa711abdfa62d"
+		}
+	}
+}
