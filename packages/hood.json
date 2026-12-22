@@ -102,6 +102,10 @@
 		"0.2.19": {
 			"commit": "eeb4433001d4470ce60a945ad3183d5b98fc40a7",
 			"sha256": "d9d610271695a90a696d3875c7b8141f203022ea64087e916a0718abb30b0c23"
+		},
+		"0.2.20": {
+			"commit": "7f487307229536a242940ecdf5735aafec5b9890",
+			"sha256": "73772aa21c3c55cfeaffb6e627c2ffafa43353b76a3e5d92fbf6ccb7eb57a00e"
 		}
 	}
 }
