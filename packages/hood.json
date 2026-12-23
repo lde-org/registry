@@ -110,6 +110,10 @@
 		"0.2.21": {
 			"commit": "81fa503fc7730740a7b3d14891423a3c8b59aeb2",
 			"sha256": "ca89c8399c02f996390bbec07b7865be1f8cc8e6970bfb1f401ccf51e81146d2"
+		},
+		"0.2.22": {
+			"commit": "143e23cb0161fe3b4abbffae80353af0d076e43e",
+			"sha256": "6f02f8aff67a6dddc8d76ee470f2dee2d4226a1dfd6a43c7b575c4bf01c05c9c"
 		}
 	}
 }
