@@ -42,6 +42,10 @@
 		"0.3.5": {
 			"commit": "7e58e08b079ee66d8dc4fcfa81a01d79adef90eb",
 			"sha256": "9687be1105a91b8b82b887af6c78b118f1375b47697214d143146641e7a8b61b"
+		},
+		"0.3.6": {
+			"commit": "13c6bd1a3063532096583cb9abf78236758c4626",
+			"sha256": "c7981c4a0483039ab1eaf1fc999f6a7db5fdf428e03538da5a2da3d06bdf3346"
 		}
 	},
 	"dependencies": {
