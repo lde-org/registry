@@ -1,0 +1,15 @@
+{
+	"name": "lusl",
+	"description": "Write your shaders in pure lua and target spirv, glsl, wgsl.",
+	"authors": [
+		"David Cruz <david@bycruz.dev>"
+	],
+	"git": "https://github.com/bycruz/lusl.git",
+	"branch": "master",
+	"versions": {
+		"0.1.0": {
+			"commit": "f08dd52475bf0b7ec37980ebbd5b4dc1f27b6bbf",
+			"sha256": "35e0edb60f00f81dbad749fbe640f1527c2406eddd755c7f5cfb9ff9a040634b"
+		}
+	}
+}
