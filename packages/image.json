@@ -30,6 +30,10 @@
 		"0.1.5": {
 			"commit": "07bf02ba23b18710f16f5f91ddc1255de4ba0b7a",
 			"sha256": "f660dedfe8f1080606bc3a0270d2e3d33aa397f52d6f6a338540184c0f1409c7"
+		},
+		"0.1.6": {
+			"commit": "e04f6cf9e4758b74cba3504768b861b9c72a6771",
+			"sha256": "72644a083cd6fad7c3fd3706a292a5242c6789c4b6dbcc905d04bd117a2cd413"
 		}
 	}
 }
