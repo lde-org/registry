@@ -70,6 +70,10 @@
 		"0.1.16": {
 			"commit": "95a82bce692ce3d4167987f8b72585ea40d98d2a",
 			"sha256": "ad1ded7fffd25b975d4654c435d6a30725f46ae03d68ac0c4b0ee7cd67485b96"
+		},
+		"0.1.17": {
+			"commit": "721a7fe23d0d73103dbe19122dbd98056b367d2a",
+			"sha256": "a727c61eadef83e76415c81683fea8c8eacba8d6834c52379b0c9b9d04337e0d"
 		}
 	}
 }
