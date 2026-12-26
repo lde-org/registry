@@ -1,0 +1,15 @@
+{
+	"name": "semver",
+	"description": "Parses, compares and matches semantic versions.",
+	"authors": [
+		"David Cruz <david@bycruz.dev>"
+	],
+	"git": "https://github.com/lde-org/semver.git",
+	"branch": "master",
+	"versions": {
+		"0.1.0": {
+			"commit": "4b3a8c6c595f793e43cd3583c50ba44db6a5620c",
+			"sha256": "94ac5cf69dd199ea8a091c9453773b8aeb8974264af2738bcc5d32d0a9fdd740"
+		}
+	}
+}
