@@ -1,0 +1,15 @@
+{
+	"name": "ansi",
+	"description": "Colours and styles for text in a terminal.",
+	"authors": [
+		"David Cruz <david@bycruz.dev>"
+	],
+	"git": "https://github.com/lde-org/ansi.git",
+	"branch": "master",
+	"versions": {
+		"0.1.0": {
+			"commit": "4a9d9af36e7e73e895a77b9ea212ac2ac010ace2",
+			"sha256": "0255b12135ff4d03ef96f1f171f55fc9bbd666774ea90732ee1f648e634c2548"
+		}
+	}
+}
