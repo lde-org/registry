@@ -140,6 +140,10 @@
 		"lastUpdated": "2026-11-08T02:59:44Z",
 		"backfilled": true
 	},
+	"semver": {
+		"firstPublished": "2026-12-26T20:13:26Z",
+		"lastUpdated": "2026-12-26T20:13:26Z"
+	},
 	"socket": {
 		"firstPublished": "2026-09-04T05:15:01Z",
 		"lastUpdated": "2026-11-08T02:59:44Z",
