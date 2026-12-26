@@ -156,6 +156,10 @@
 		"lastUpdated": "2026-11-08T02:59:44Z",
 		"backfilled": true
 	},
+	"sea": {
+		"firstPublished": "2026-12-26T20:44:37Z",
+		"lastUpdated": "2026-12-26T20:44:37Z"
+	},
 	"semver": {
 		"firstPublished": "2026-12-26T20:13:26Z",
 		"lastUpdated": "2026-12-26T20:13:26Z"
