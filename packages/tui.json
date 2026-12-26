@@ -1,0 +1,18 @@
+{
+	"name": "tui",
+	"description": "Keys, prompts, lists and progress for programs in a terminal.",
+	"authors": [
+		"David Cruz <david@bycruz.dev>"
+	],
+	"git": "https://github.com/lde-org/tui.git",
+	"branch": "master",
+	"versions": {
+		"0.1.0": {
+			"commit": "bf3f1404aa1345d99d2cc0b39e9f9729f006474a",
+			"sha256": "7efe6602df79b261f5be959ac942fc35074c533561081866d4cf7ffef3c22512"
+		}
+	},
+	"dependencies": {
+		"ansi": "^0.1.0"
+	}
+}
