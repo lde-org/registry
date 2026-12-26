@@ -26,6 +26,13 @@
 		"0.2.3": {
 			"commit": "ea9e1f9dafd2a0ab2dc098305ce45be7ec27ebb4",
 			"sha256": "395d50e8baf41329582de9fdf36c8182a430cbf478552657ab02fc39a339b33c"
+		},
+		"0.2.4": {
+			"commit": "92e9aff5eeb154fd0120dc4e887fea4414c51383",
+			"sha256": "6749623e9a902f21704db7038b9e2d46112aea580b3240266ba0b0124a16aaa1"
 		}
+	},
+	"dependencies": {
+		"mbedtls-sys": "^0.1.1"
 	}
 }
