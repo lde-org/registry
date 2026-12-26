@@ -47,6 +47,10 @@
 		"lastUpdated": "2026-12-21T22:02:55Z",
 		"backfilled": true
 	},
+	"fetch": {
+		"firstPublished": "2026-12-26T20:38:21Z",
+		"lastUpdated": "2026-12-26T20:38:21Z"
+	},
 	"fs": {
 		"firstPublished": "2026-08-16T04:51:41Z",
 		"lastUpdated": "2026-12-26T19:52:48Z",
@@ -134,10 +138,18 @@
 		"lastUpdated": "2026-12-26T19:32:05Z",
 		"backfilled": true
 	},
+	"prof": {
+		"firstPublished": "2026-12-26T20:38:34Z",
+		"lastUpdated": "2026-12-26T20:38:34Z"
+	},
 	"rapidhash": {
 		"firstPublished": "2026-08-17T09:15:28Z",
 		"lastUpdated": "2026-11-08T02:59:44Z",
 		"backfilled": true
+	},
+	"rocked": {
+		"firstPublished": "2026-12-26T20:39:31Z",
+		"lastUpdated": "2026-12-26T20:39:31Z"
 	},
 	"rv": {
 		"firstPublished": "2026-09-17T09:50:36Z",
