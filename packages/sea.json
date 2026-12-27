@@ -14,6 +14,10 @@
 		"0.1.1": {
 			"commit": "149ce52580235abbcea5957e4986cdfdffd98025",
 			"sha256": "bebeacb71f7c86c7c95570f6b473732d6a24bccd45d09cb0d1ba8262fe92dc5f"
+		},
+		"0.1.2": {
+			"commit": "719df5cf8ca78f92cdb3f4d1e156d369f4730177",
+			"sha256": "ae8e0e80fc948fd81169d669af88b5429c71e095e123f7962f18bf3aa47f147b"
 		}
 	},
 	"dependencies": {
