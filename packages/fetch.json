@@ -1,0 +1,19 @@
+{
+	"name": "fetch",
+	"description": "HTTP requests on every platform, one at a time or many in parallel.",
+	"authors": [
+		"David Cruz <david@bycruz.dev>"
+	],
+	"git": "https://github.com/lde-org/fetch.git",
+	"branch": "master",
+	"versions": {
+		"0.1.0": {
+			"commit": "d2280e0bddd030f9f5df7a4a362a6a1e6b599eb4",
+			"sha256": "a6ef405071eebca9366de728867c71f872633e4633c85460c69af69db461ccb9"
+		}
+	},
+	"dependencies": {
+		"curl-sys": "^0.1.11",
+		"fs": "^0.3.7"
+	}
+}

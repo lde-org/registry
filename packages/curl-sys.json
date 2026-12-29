@@ -50,6 +50,21 @@
 		"0.1.10": {
 			"commit": "9171c04f0f806fe337b8534ca9a402466338c0fb",
 			"sha256": "510341b1b8837601a6c0108ed1d0d3a5e3fb56ea7212a8273182bf69c9c9e32f"
+		},
+		"0.1.11": {
+			"commit": "d2c1088b30bd5a310427e13071a5f56ed9990b78",
+			"sha256": "126c7eede109bfaceb97dd5fa8208210722c9f2972b42bfeb633b094144477e6"
+		},
+		"0.1.12": {
+			"commit": "365bd1f1ac41cdf28254d19301c5838f85205e43",
+			"sha256": "49d503bb38b4d41376940c61dc82c667f49f8603b8ae9e995c43a00abee061ed"
+		},
+		"0.1.13": {
+			"commit": "9d33d7aacfae1352fc18c93662ce3b0d5d43bf21",
+			"sha256": "63768f89b5e48705e723f3cda2f51f3eeea00e45d7178337f52355cedd0b092b"
 		}
+	},
+	"dependencies": {
+		"mbedtls-sys": "^0.1.1"
 	}
 }

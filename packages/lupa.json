@@ -14,6 +14,16 @@
 		"0.1.1": {
 			"commit": "af2483ff3dee8918b3d413aa40accabfa47dc952",
 			"sha256": "3ca8db9115416dff98ced8b7c58986ab96e9529e2ae5a073129c11f8b566e669"
+		},
+		"0.1.2": {
+			"commit": "8d2415e55a8aed92fe705887eeb91fc1542ed4a1",
+			"sha256": "91d12732b246cf674f5722489d5ad5bf352aeb6ed2fc3c5550fc98ce7738715a"
 		}
+	},
+	"dependencies": {
+		"glapi": "0.1",
+		"hood": "0.2",
+		"vkapi": "0.1",
+		"winit": "0.1"
 	}
 }

@@ -46,10 +46,18 @@
 		"0.3.6": {
 			"commit": "13c6bd1a3063532096583cb9abf78236758c4626",
 			"sha256": "c7981c4a0483039ab1eaf1fc999f6a7db5fdf428e03538da5a2da3d06bdf3346"
+		},
+		"0.3.7": {
+			"commit": "06fb5f28a5aa0d07175eee1105c44855532910aa",
+			"sha256": "e5c217634663f321f4825cacfca014fd8c051e1c12496a36867bcf0f9ba7607c"
+		},
+		"0.3.8": {
+			"commit": "c3e240a8eec6d5dab97a1a0e8fd038cf7724f264",
+			"sha256": "a7524c05aa4066a487cebd9dce167d54ccff2e6f2e67052d4c147be41a641e56"
 		}
 	},
 	"dependencies": {
-		"path": "^0.1.0",
+		"path": "^0.1.1",
 		"utf8": "^0.1.0"
 	}
 }

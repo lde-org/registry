@@ -10,6 +10,15 @@
 		"0.1.0": {
 			"commit": "fffd1657ec146b136f4416a297faa6af59ebeeaa",
 			"sha256": "2ec0d9d46b7b18b0c63d37ffed93de6bbfe1d7c742b9d731b345bedaaec871b2"
+		},
+		"0.1.1": {
+			"commit": "67a8c05e8450b29a8655ee796b1255c8a52b0cbf",
+			"sha256": "f9b4392aa9b503144e67e52c3b5e91299ac43ba8db012fb2bee56805d49a21dd"
 		}
+	},
+	"dependencies": {
+		"deflate-sys": "^0.1.2",
+		"fs": "^0.3.7",
+		"path": "^0.1.1"
 	}
 }

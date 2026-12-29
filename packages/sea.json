@@ -1,0 +1,40 @@
+{
+	"name": "sea",
+	"description": "Turns Lua code into self-contained programs: executables, shared libraries, Android, iOS and web apps.",
+	"authors": [
+		"David Cruz <david@bycruz.dev>"
+	],
+	"git": "https://github.com/lde-org/sea.git",
+	"branch": "master",
+	"versions": {
+		"0.1.0": {
+			"commit": "77016f330b940ba79fed61922c9d9fad5dc335f5",
+			"sha256": "3b716c896460f0288dfabcd7eb941374aa9b9f9c19972406d130878869066b87"
+		},
+		"0.1.1": {
+			"commit": "149ce52580235abbcea5957e4986cdfdffd98025",
+			"sha256": "bebeacb71f7c86c7c95570f6b473732d6a24bccd45d09cb0d1ba8262fe92dc5f"
+		},
+		"0.1.2": {
+			"commit": "719df5cf8ca78f92cdb3f4d1e156d369f4730177",
+			"sha256": "ae8e0e80fc948fd81169d669af88b5429c71e095e123f7962f18bf3aa47f147b"
+		},
+		"0.1.3": {
+			"commit": "f25ddbc6a69e300239461fb2e82115a9021adc77",
+			"sha256": "55532024554a15e9f3291ae0a177437d1fa8d712541de6675bedc0b95dca5136"
+		},
+		"0.1.4": {
+			"commit": "69fc3da128b88e0a9aa727fcb72689592b7dcd33",
+			"sha256": "10f0303350cfa952cc570514a4baf4f10d739f937658e77e879e737ba8f8bb78"
+		}
+	},
+	"dependencies": {
+		"archive": "^0.1.1",
+		"env": "0.1",
+		"fetch": "^0.1.0",
+		"fs": "^0.3.7",
+		"path": "^0.1.1",
+		"process": "^0.1.4",
+		"rapidhash": "^0.1.1"
+	}
+}

@@ -3,6 +3,10 @@
 		"firstPublished": "2026-11-22T03:38:53Z",
 		"lastUpdated": "2026-11-22T03:38:53Z"
 	},
+	"ansi": {
+		"firstPublished": "2026-12-26T20:13:15Z",
+		"lastUpdated": "2026-12-26T20:13:15Z"
+	},
 	"ansicolor": {
 		"firstPublished": "2026-08-16T12:25:14Z",
 		"lastUpdated": "2026-12-23T22:40:21Z",
@@ -10,7 +14,7 @@
 	},
 	"archive": {
 		"firstPublished": "2026-08-16T05:28:00Z",
-		"lastUpdated": "2026-11-08T02:59:44Z",
+		"lastUpdated": "2026-12-26T19:59:26Z",
 		"backfilled": true
 	},
 	"clap": {
@@ -25,12 +29,12 @@
 	},
 	"curl-sys": {
 		"firstPublished": "2026-08-16T05:25:17Z",
-		"lastUpdated": "2026-12-21T20:54:45Z",
+		"lastUpdated": "2026-12-29T08:12:22Z",
 		"backfilled": true
 	},
 	"deflate-sys": {
 		"firstPublished": "2026-08-16T05:24:24Z",
-		"lastUpdated": "2026-12-25T18:53:47Z",
+		"lastUpdated": "2026-12-29T07:53:29Z",
 		"backfilled": true
 	},
 	"dotenv": {
@@ -43,9 +47,13 @@
 		"lastUpdated": "2026-12-21T22:02:55Z",
 		"backfilled": true
 	},
+	"fetch": {
+		"firstPublished": "2026-12-26T20:38:21Z",
+		"lastUpdated": "2026-12-26T20:38:21Z"
+	},
 	"fs": {
 		"firstPublished": "2026-08-16T04:51:41Z",
-		"lastUpdated": "2026-12-23T21:14:59Z",
+		"lastUpdated": "2026-12-29T20:23:06Z",
 		"backfilled": true
 	},
 	"fstrings": {
@@ -55,7 +63,7 @@
 	},
 	"git2-sys": {
 		"firstPublished": "2026-08-16T05:19:31Z",
-		"lastUpdated": "2026-11-29T10:26:28Z",
+		"lastUpdated": "2026-12-29T08:15:30Z",
 		"backfilled": true
 	},
 	"glapi": {
@@ -87,7 +95,7 @@
 	},
 	"json": {
 		"firstPublished": "2026-09-10T07:39:47Z",
-		"lastUpdated": "2026-12-22T19:03:06Z",
+		"lastUpdated": "2026-12-29T08:01:03Z",
 		"backfilled": true
 	},
 	"kmafeni04/dotenv": {
@@ -97,7 +105,7 @@
 	},
 	"lua-sys": {
 		"firstPublished": "2026-08-16T05:21:05Z",
-		"lastUpdated": "2026-11-29T09:49:30Z",
+		"lastUpdated": "2026-12-26T23:09:28Z",
 		"backfilled": true
 	},
 	"lupa": {
@@ -122,27 +130,43 @@
 	},
 	"path": {
 		"firstPublished": "2026-08-16T05:26:35Z",
-		"lastUpdated": "2026-11-08T02:59:44Z",
+		"lastUpdated": "2026-12-26T19:29:41Z",
 		"backfilled": true
 	},
 	"process": {
 		"firstPublished": "2026-08-27T17:33:49Z",
-		"lastUpdated": "2026-12-21T09:31:06Z",
+		"lastUpdated": "2026-12-27T09:04:38Z",
 		"backfilled": true
+	},
+	"prof": {
+		"firstPublished": "2026-12-26T20:38:34Z",
+		"lastUpdated": "2026-12-26T20:38:34Z"
 	},
 	"rapidhash": {
 		"firstPublished": "2026-08-17T09:15:28Z",
-		"lastUpdated": "2026-11-08T02:59:44Z",
+		"lastUpdated": "2026-12-29T10:09:02Z",
 		"backfilled": true
+	},
+	"rocked": {
+		"firstPublished": "2026-12-26T20:39:31Z",
+		"lastUpdated": "2026-12-26T20:39:31Z"
 	},
 	"rv": {
 		"firstPublished": "2026-09-17T09:50:36Z",
 		"lastUpdated": "2026-11-08T02:59:44Z",
 		"backfilled": true
 	},
+	"sea": {
+		"firstPublished": "2026-12-26T20:44:37Z",
+		"lastUpdated": "2026-12-26T20:44:37Z"
+	},
+	"semver": {
+		"firstPublished": "2026-12-26T20:13:26Z",
+		"lastUpdated": "2026-12-26T20:13:26Z"
+	},
 	"socket": {
 		"firstPublished": "2026-09-04T05:15:01Z",
-		"lastUpdated": "2026-11-08T02:59:44Z",
+		"lastUpdated": "2026-12-29T09:47:50Z",
 		"backfilled": true
 	},
 	"ssdg": {
@@ -213,6 +237,10 @@
 		"firstPublished": "2026-09-23T09:18:51Z",
 		"lastUpdated": "2026-09-23T09:18:51Z"
 	},
+	"tui": {
+		"firstPublished": "2026-12-26T20:15:39Z",
+		"lastUpdated": "2026-12-26T20:15:39Z"
+	},
 	"utf8": {
 		"firstPublished": "2026-11-06T21:53:13Z",
 		"lastUpdated": "2026-11-06T21:53:13Z"
@@ -223,7 +251,7 @@
 	},
 	"winapi": {
 		"firstPublished": "2026-09-17T10:13:26Z",
-		"lastUpdated": "2026-11-08T02:59:44Z",
+		"lastUpdated": "2026-12-26T20:04:33Z",
 		"backfilled": true
 	},
 	"winit": {

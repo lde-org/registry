@@ -1,0 +1,21 @@
+{
+	"name": "prof",
+	"description": "Profiles a Lua state: CPU time, memory, leaks, and why the JIT compiler gave up.",
+	"authors": [
+		"David Cruz <david@bycruz.dev>"
+	],
+	"git": "https://github.com/lde-org/prof.git",
+	"branch": "master",
+	"versions": {
+		"0.1.0": {
+			"commit": "982d6f97e6ed1ac90b72d89ed7e95789325306fb",
+			"sha256": "7c61799922cc99f72b7d852196f0fe5a1ebb5786574f6939858ebf332c1d03a3"
+		}
+	},
+	"dependencies": {
+		"fs": "^0.3.7",
+		"json": "^0.1.6",
+		"lua-sys": "^0.2.2",
+		"path": "^0.1.1"
+	}
+}

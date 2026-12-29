@@ -1,0 +1,30 @@
+{
+	"name": "rocked",
+	"description": "Reads rockspecs and the lists of luarocks.org, and runs the build and test backends of LuaRocks.",
+	"authors": [
+		"David Cruz <david@bycruz.dev>"
+	],
+	"git": "https://github.com/lde-org/rocked.git",
+	"branch": "master",
+	"versions": {
+		"0.1.0": {
+			"commit": "fe24c32b3a3116164203eafa0cc154c4a5d48947",
+			"sha256": "5300bf85e4e084360e46167c5b786f792357589d1392607aac633ac94c311911"
+		},
+		"0.1.1": {
+			"commit": "421b74aaa1e6a44988178bfa59786856da5f6793",
+			"sha256": "4f7e71c6c3a0e1057444f816569616d76d1d9fe9c641538484519e653316d354"
+		},
+		"0.1.2": {
+			"commit": "8ee93e0220e31bacc4959a07ef640b0c4c37ebae",
+			"sha256": "b8faea64da11a7ecffabc0f204f36aaa0fc8e8e9dde8cf1ccd8337c93918d3e3"
+		}
+	},
+	"dependencies": {
+		"env": "0.1",
+		"fs": "^0.3.7",
+		"lua-sys": "^0.2.2",
+		"path": "^0.1.1",
+		"process": "^0.1.6"
+	}
+}
