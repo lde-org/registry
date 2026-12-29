@@ -105,6 +105,11 @@
 			"commit": "5bee528edecbf76dae9c3c4c426efb1fb33c2842",
 			"git": "https://github.com/beat-player/treble.git",
 			"sha256": "faaa65415343ab46a566f5fc18e7ec047b723b4df8ca2a8b3052598205d32647"
+		},
+		"0.2.23": {
+			"commit": "9f21338573c57139ea3c27aad77b567cbf374626",
+			"git": "https://github.com/beat-player/treble.git",
+			"sha256": "fc89b62a215c4e5e0c568e5cb2065c554f86e11fad2efd1d6ce96c5ed4a5ca7e"
 		}
 	},
 	"revoked": [
