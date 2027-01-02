@@ -118,10 +118,16 @@
 			"sha256": "bed02f30f2c64fb0043f693fcab3d8b5843ab0d05e08cfa3a4c9c0975ba914d5"
 		},
 		"0.2.26": {
+			"branch": "HEAD",
 			"commit": "0e4c13e2e3c529207f9dbe5d80a649ca717c3d26",
 			"git": "https://github.com/beat-player/treble.git",
-			"branch": "HEAD",
 			"sha256": "07f106be5d4b624a5f6b7f60b042811217020d067dc9d858b6611ba9e10c7773"
+		},
+		"0.2.27": {
+			"commit": "3b94e16ded4279cc055cc4798015cc71f6cf2b14",
+			"git": "https://github.com/beat-player/treble.git",
+			"branch": "HEAD",
+			"sha256": "848baa820198c611d8d7688eaed3f6efe1457ac0e3a6f984ac81c641024fea08"
 		}
 	},
 	"revoked": [
