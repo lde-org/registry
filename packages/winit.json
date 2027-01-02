@@ -164,10 +164,16 @@
 			"sha256": "5770272bfa510594fa204d468de53bbd571b61044902dc892f883ec0ef6cb862"
 		},
 		"0.1.34": {
+			"branch": "HEAD",
 			"commit": "dd5c520fc6c3d8a6b33e2c1491846653e9c0c411",
 			"git": "https://github.com/wfl-org/winit.git",
-			"branch": "HEAD",
 			"sha256": "7ccd74021822bf9195815ff0939a522de02db2368e95d79f5f22ed0a880bd6ca"
+		},
+		"0.1.35": {
+			"commit": "d4c99815006af65f1faf2e0935f2f21cbd7df4bb",
+			"git": "https://github.com/wfl-org/winit.git",
+			"branch": "HEAD",
+			"sha256": "ab6d4b7d3b9e1d026f70411490f4b9d31602932828be242be5690312f5461f73"
 		}
 	}
 }
