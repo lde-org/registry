@@ -166,11 +166,15 @@
 		"0.1.39": {
 			"commit": "e7de75bc8a870383ac149003cd5905eb334b6a54",
 			"sha256": "1537fdd6e493d98b42f81d7a70797018995dc2fc2107608c02ed08bbaaadc738"
+		},
+		"0.1.40": {
+			"commit": "1dfbc1b4c574830edcb4675f95e24e9f3fc47e49",
+			"sha256": "1db7bd9c271ba30eb4939473b2479d7adac0a3965cd72a7f2c1065dad0d53408"
 		}
 	},
 	"dependencies": {
 		"fs": "^0.3.7",
-		"hood": "^0.2.24",
+		"hood": "^0.2.28",
 		"image": "^0.1",
 		"texter": "^0.1.17",
 		"utf8": "^0.1.0",
